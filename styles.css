@@ -208,3 +208,7 @@ a:hover { color: var(--link-hover); }
 .projects h2 {
   font-weight: 600;
 }
+
+.about p { line-height: 1.6; }
+
+.bookshelf { margin-top: 12px; }
