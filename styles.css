@@ -43,10 +43,11 @@ body {
   row-gap: 28px;
 }
 
-/* The photo takes no height of its own, so its row is exactly as tall as the text beside it. */
+/* The photo is a fixed 180px tall, whatever the height of the text beside it. */
 .photo {
   grid-area: photo;
   position: relative;
+  height: 180px;
 }
 
 .headshot {
@@ -108,7 +109,7 @@ a:hover { color: var(--link-hover); }
     grid-template-areas: "photo" "socials" "about";
     row-gap: 28px;
   }
-  .photo { width: 100%; max-width: 360px; aspect-ratio: 300 / 196; }
+  .photo { width: 100%; max-width: 360px; aspect-ratio: 300 / 196; height: auto; }
 }
 
 /* Blog posts */
