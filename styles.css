@@ -92,7 +92,13 @@ h2 {
 .socials {
   grid-area: socials;
   color: var(--link);
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
+
+.socials a { display: flex; }
+.socials svg { width: 16px; height: 16px; }
 
 a {
   color: var(--link);
@@ -112,6 +118,13 @@ a:hover { color: var(--link-hover); }
   .photo { width: 100%; max-width: 360px; aspect-ratio: 300 / 196; height: auto; }
 }
 
+.footer {
+  margin-top: 64px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
 /* Blog posts */
 .post { max-width: 820px; }
 
@@ -123,6 +136,17 @@ a:hover { color: var(--link-hover); }
   letter-spacing: -0.01em;
   line-height: 1.15;
 }
+
+.updated {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.beli {
+  color: #134f5c;
+  font-weight: 600;
+}
+.beli:hover { color: #134f5c; opacity: 0.7; }
 
 .post-meta {
   color: var(--muted);
